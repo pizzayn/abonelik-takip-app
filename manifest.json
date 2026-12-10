@@ -1,0 +1,22 @@
+{
+  "name": "Abonelik Takip",
+  "short_name": "Abonelik",
+  "start_url": "/abonelik-takip-app/",
+  "scope": "/abonelik-takip-app/",
+  "display": "standalone",
+  "background_color": "#FFF7F8",
+  "theme_color": "#A4161A",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "/abonelik-takip-app/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/abonelik-takip-app/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
