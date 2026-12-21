@@ -33,9 +33,9 @@
     <link rel="manifest" href="/abonelik-takip-app/manifest.json" />
     <style>
       /* iPhone: Safari araç çubuğu altında kalmasın diye görünür yükseklik (dvh); çentik ve ana ekran çubuğu boşlukları */
-      html, body { height: 100%; height: 100dvh; -webkit-text-size-adjust: 100%; overscroll-behavior: none; }
+      html, body { margin: 0; height: 100%; -webkit-text-size-adjust: 100%; overscroll-behavior: none; }
       body { background: linear-gradient(#A4161A 50%, #ffffff 50%); -webkit-tap-highlight-color: transparent; }
-      #root { height: 100%; height: 100dvh; padding-top: env(safe-area-inset-top); padding-bottom: env(safe-area-inset-bottom); box-sizing: border-box; }
+      #root { position: fixed; top: 0; right: 0; bottom: 0; left: 0; display: flex; }
       * { touch-action: manipulation; }
       input, textarea { font-size: 16px !important; }
     </style>
@@ -46,6 +46,6 @@
     <noscript> You need to enable JavaScript to run this app. </noscript>
     <!-- The root element for your Expo app. -->
     <div id="root"></div>
-  <script src="/abonelik-takip-app/_expo/static/js/web/index-eabc8da17df7d8ed5e1b05f4f90ac98c.js" defer></script>
+  <script src="/abonelik-takip-app/_expo/static/js/web/index-c1e3c1d63db3fda5d24cc471362a4cb3.js" defer></script>
 </body>
 </html>
